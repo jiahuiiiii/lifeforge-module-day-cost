@@ -1,0 +1,80 @@
+{
+  "title": "Harga Harian",
+  "description": "Jejak kos purata harian kehidupan anda.",
+  "subsections": {
+    "dashboard": "Papan Pemuka",
+    "boxes": "Kotak",
+    "reports": "Laporan",
+    "journal": "Jurnal",
+    "subscriptions": "Langganan",
+    "wishlist": "Senarai Hajat"
+  },
+  "subsectionsTitleAndDesc": {
+    "items": {
+      "title": "Barang",
+      "description": "Barang fizikal yang anda jejak"
+    },
+    "categories": {
+      "title": "Kategori",
+      "description": "Urus kategori barang"
+    },
+    "boxes": {
+      "title": "Kotak",
+      "description": "Atur barang berdasarkan lokasi penyimpanan"
+    },
+    "reports": {
+      "title": "Laporan",
+      "description": "Analitik aset dan kalender siklus hidup"
+    },
+    "journal": {
+      "title": "Jurnal",
+      "description": "Catatan pribadi dan log tentang barang Anda"
+    },
+    "subscriptions": {
+      "title": "Langganan",
+      "description": "Jejak layanan digital berulang"
+    },
+    "wishlist": {
+      "title": "Senarai Hajat",
+      "description": "Barang yang Anda rencanakan untuk dibeli"
+    }
+  },
+  "buttons": {
+    "addItem": "Tambah Barang",
+    "addBox": "Tambah Kotak",
+    "addSubscription": "Tambah Langganan",
+    "addJournalEntry": "Tambah Entri Jurnal",
+    "addToWishlist": "Tambah ke Senarai Hajat",
+    "viewReports": "Lihat Laporan"
+  },
+  "empty": {
+    "items": {
+      "title": "Belum ada barang",
+      "description": "Tambahkan barang pertama Anda untuk mulai melacak biaya harian"
+    },
+    "locations": {
+      "title": "Belum ada kotak",
+      "description": "Buat kotak penyimpanan untuk mengatur barang berdasarkan lokasi"
+    },
+    "logs": {
+      "title": "Belum ada entri jurnal",
+      "description": "Mulailah menulis tentang pengalaman Anda dengan barang-barang Anda"
+    },
+    "subscriptions": {
+      "title": "Belum ada langganan",
+      "description": "Tambahkan langganan pertama Anda untuk mulai melacak layanan digital berulang"
+    },
+    "wishlist": {
+      "title": "Belum ada barang di senarai hajat",
+      "description": "Tambahkan barang ke senarai hajat Anda untuk merencanakan pembelian di masa depan"
+    },
+    "reports": {
+      "title": "Belum ada laporan",
+      "description": "Tambahkan barang dan langganan untuk mulai melihat analitik aset dan kalender siklus hidup Anda"
+    },
+    "categories": {
+      "title": "Belum ada kategori",
+      "description": "Buat kategori untuk mengatur barang Anda"
+    }
+  }
+}

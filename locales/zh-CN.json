@@ -1,0 +1,80 @@
+{
+  "title": "日均费用",
+  "description": "追踪您实物资产的日均费用。",
+  "subsections": {
+    "dashboard": "仪表盘",
+    "boxes": "收纳盒",
+    "reports": "报告",
+    "journal": "日记",
+    "subscriptions": "订阅",
+    "wishlist": "心愿单"
+  },
+  "subsectionsTitleAndDesc": {
+    "items": {
+      "title": "物品",
+      "description": "您追踪的实物物品"
+    },
+    "categories": {
+      "title": "类别",
+      "description": "管理物品类别"
+    },
+    "boxes": {
+      "title": "收纳盒",
+      "description": "按存储位置组织物品"
+    },
+    "reports": {
+      "title": "报告",
+      "description": "资产分析和生命周期日历"
+    },
+    "journal": {
+      "title": "日记",
+      "description": "关于您的物品的个人笔记和日志"
+    },
+    "subscriptions": {
+      "title": "订阅",
+      "description": "追踪重复的数字服务"
+    },
+    "wishlist": {
+      "title": "心愿单",
+      "description": "您计划购买的物品"
+    }
+  },
+  "buttons": {
+    "addItem": "添加物品",
+    "addBox": "添加收纳盒",
+    "addSubscription": "添加订阅",
+    "addJournalEntry": "添加日记条目",
+    "addToWishlist": "添加到心愿单",
+    "viewReports": "查看报告"
+  },
+  "empty": {
+    "items": {
+      "title": "暂无物品",
+      "description": "添加您的第一件物品，开始追踪日均费用"
+    },
+    "locations": {
+      "title": "暂无收纳盒",
+      "description": "创建一个存储盒，根据位置组织您的物品"
+    },
+    "logs": {
+      "title": "暂无日记条目",
+      "description": "开始写下您与物品的经历"
+    },
+    "subscriptions": {
+      "title": "暂无订阅",
+      "description": "添加您的第一个订阅，开始追踪数字服务的费用"
+    },
+    "wishlist": {
+      "title": "暂无心愿单",
+      "description": "添加您计划购买的物品到心愿单"
+    },
+    "reports": {
+      "title": "暂无报告",
+      "description": "添加物品和订阅以生成有意义的报告"
+    },
+    "categories": {
+      "title": "暂无类别",
+      "description": "创建类别以组织您的物品"
+    }
+  }
+}

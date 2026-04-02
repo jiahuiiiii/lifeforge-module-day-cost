@@ -1,0 +1,100 @@
+{
+  "title": "Day Cost",
+  "description": "Track the daily average cost of your physical possessions.",
+  "subsections": {
+    "dashboard": "Dashboard",
+    "boxes": "Boxes",
+    "reports": "Reports",
+    "journal": "Journal",
+    "subscriptions": "Subscriptions",
+    "wishlist": "Wishlist"
+  },
+  "subsectionsTitleAndDesc": {
+    "items": {
+      "title": "Items",
+      "description": "Your tracked physical items"
+    },
+    "categories": {
+      "title": "Categories",
+      "description": "Manage item categories"
+    },
+    "boxes": {
+      "title": "Boxes",
+      "description": "Organize items by storage location"
+    },
+    "reports": {
+      "title": "Reports",
+      "description": "Asset analytics and lifecycle calendar"
+    },
+    "journal": {
+      "title": "Journal",
+      "description": "Personal notes and logs about your items"
+    },
+    "subscriptions": {
+      "title": "Subscriptions",
+      "description": "Track recurring digital services"
+    },
+    "wishlist": {
+      "title": "Wishlist",
+      "description": "Items you plan to purchase"
+    }
+  },
+  "buttons": {
+    "addItem": "Add Item",
+    "addBox": "Add Box",
+    "addCategory": "Add Category",
+    "changeCurrency": "Change Currency",
+    "addSubscription": "Add Subscription",
+    "addJournalEntry": "Add Journal Entry",
+    "addToWishlist": "Add to Wishlist",
+    "viewReports": "View Reports",
+    "editSubscription": "Edit Subscription",
+    "editWishlistItem": "Edit Wishlist Item"
+  },
+  "empty": {
+    "items": {
+      "title": "No items yet",
+      "description": "Add your first item to start tracking its daily cost"
+    },
+    "locations": {
+      "title": "No boxes yet",
+      "description": "Create a storage box to organize your items by location"
+    },
+    "logs": {
+      "title": "No journal entries yet",
+      "description": "Start writing about your experiences with your items"
+    },
+    "subscriptions": {
+      "title": "No subscriptions yet",
+      "description": "Add your digital subscriptions to track recurring costs"
+    },
+    "wishlist": {
+      "title": "Nothing here yet",
+      "description": "Add items you plan to buy to your wishlist"
+    },
+    "reports": {
+      "title": "No data yet",
+      "description": "Add items and subscriptions to see your daily cost reports"
+    },
+    "categories": {
+      "title": "No categories yet",
+      "description": "Create categories to organize your items"
+    },
+    "dashboard": {
+      "title": "Welcome to Day Cost",
+      "description": "Start by adding your items and subscriptions to see your daily cost insights"
+    },
+    "search": {
+      "title": "No results",
+      "description": "Try adjusting your search or filter to find what you're looking for"
+    },
+    "notFound": {
+      "title": "Page not found",
+      "description": "The page you're looking for doesn't exist. Check the URL or return to the dashboard."
+    },
+    "boxItems": {
+      "title": "This box is empty",
+      "description": "Add items to this box to keep them organized by location"
+    }
+  }
+}

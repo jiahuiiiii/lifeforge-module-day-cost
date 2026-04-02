@@ -1,0 +1,72 @@
+{
+  "title": "每日成本",
+  "description": "追踪您生活的每日平均成本。",
+  "subsections": {
+    "dashboard": "儀表板",
+    "boxes": "收納盒",
+    "reports": "報告",
+    "journal": "日記",
+    "subscriptions": "訂閱",
+    "wishlist": "願望清單"
+  },
+  "subsectionsTitleAndDesc": {
+    "items": {
+      "title": "物品",
+      "description": "您追踪的實物物品"
+    },
+    "categories": {
+      "title": "類別",
+      "description": "管理物品類別"
+    },
+    "boxes": {
+      "title": "收納盒",
+      "description": "按存儲位置組織物品"
+    },
+    "reports": {
+      "title": "報告",
+      "description": "資產分析和生命周期日曆"
+    },
+    "journal": {
+      "title": "日記",
+      "description": "關於您的物品的個人筆記和日志"
+    },
+    "subscriptions": {
+      "title": "訂閱",
+      "description": "追踪重複的數字服務"
+    },
+    "wishlist": {
+      "title": "願望清單",
+      "description": "您計劃購買的物品"
+    }
+  },
+  "buttons": {
+    "addItem": "添加物品",
+    "addBox": "添加收納盒",
+    "addSubscription": "添加訂閱",
+    "addJournalEntry": "添加日記條目",
+    "addToWishlist": "添加到願望清單",
+    "viewReports": "查看報告"
+  },
+  "empty": {
+    "items": {
+      "title": "尚無物品",
+      "description": "添加您的第一件物品，開始追踪每日成本"
+    },
+    "locations": {
+      "title": "尚無收納盒",
+      "description": "創建一個存儲盒，根據位置組織您的物品"
+    },
+    "logs": {
+      "title": "尚無日記條目",
+      "description": "開始寫下您與物品的經歷"
+    },
+    "subscriptions": {
+      "title": "尚無訂閱",
+      "description": "添加您的第一個訂閱，開始追踪重複的數字服務"
+    },
+    "wishlist": {
+      "title": "尚無願望清單",
+      "description": "添加您計劃購買的物品，開始追踪您的願望清單"
+    }
+  }
+}

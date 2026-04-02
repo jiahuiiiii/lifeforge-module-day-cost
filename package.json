@@ -1,0 +1,30 @@
+{
+  "name": "@lifeforge/jiahuiiiii--day-cost",
+  "displayName": "Day Cost",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jiahuiiiii/lifeforge-module-day-cost.git"
+  },
+  "version": "0.0.1",
+  "author": "jiahuiiiii <wongjiahui0915@gmail.com>",
+  "description": "Track the daily average cost of your life.",
+  "scripts": {
+    "types": "cd client && bun tsc",
+    "build:client": "cd client && bun run vite build",
+    "build:server": "bun build ./server/index.ts --outdir ./server/dist --target node --external @lifeforge/server-utils --external zod"
+  },
+  "dependencies": {
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {},
+  "lifeforge": {
+    "icon": "arcticons:me-lifestyle-routine",
+    "category": "Finance"
+  },
+  "peerDependencies": {
+    "@lifeforge/server-utils": "0.0.1",
+    "lifeforge-ui": "0.25.29-1",
+    "shared": "0.0.1"
+  }
+}
